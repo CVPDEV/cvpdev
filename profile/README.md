@@ -3,7 +3,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
-    <img src="https://app.devin.ai/attachments/c058eb06-6d13-4c56-ac41-8b76869a22fe/logo-light.svg" alt="CVP" width="240">
+    <img src="assets/logo-light.svg" alt="CVP" width="240">
   </picture>
 </p>
 
